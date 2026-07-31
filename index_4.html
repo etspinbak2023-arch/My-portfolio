@@ -1,0 +1,1788 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gérard Folo Bilambo — Territory Manager Representative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink-bg: #10151C;
+    --ink-bg-2: #1B222C;
+    --paper: #F2F0EA;
+    --paper-2: #E7E3D8;
+    --text-light: #E9E6DD;
+    --text-dim: #9CA3AE;
+    --text-dark: #171410;
+    --gold: #D6A94B;
+    --green: #3E7C5A;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter', sans-serif;
+    background:var(--ink-bg);
+    color:var(--text-light);
+    line-height:1.6;
+  }
+  h1,h2,h3{font-family:'Fraunces', serif;}
+  a{color:inherit;text-decoration:none;}
+  .mono{font-family:'IBM Plex Mono', monospace; letter-spacing:0.02em;}
+
+  nav{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    display:flex; justify-content:space-between; align-items:center;
+    padding:1.5rem 5%;
+    background:rgba(16,21,28,0.85);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(233,230,221,0.08);
+  }
+  .nav-name{font-family:'Fraunces', serif; font-weight:600; font-size:1.1rem;}
+  .nav-links{display:flex; gap:2rem; font-size:0.9rem;}
+  .nav-links a{opacity:0.75; transition:opacity 0.2s;}
+  .nav-links a:hover{opacity:1; color:var(--gold);}
+
+  .hero{
+    min-height:100vh;
+    display:flex; align-items:center;
+    gap:4rem;
+    padding:8rem 5% 4rem;
+    position:relative;
+    overflow:hidden;
+    flex-wrap:wrap;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; top:-20%; right:-10%;
+    width:600px; height:600px;
+    background:radial-gradient(circle, rgba(214,169,75,0.10) 0%, transparent 70%);
+    pointer-events:none;
+  }
+  .hero-text{flex:1; min-width:320px;}
+  .hero-photo{
+    width:200px; height:200px;
+    border-radius:6px;
+    overflow:hidden;
+    border:1px solid rgba(214,169,75,0.35);
+    flex-shrink:0;
+  }
+  .hero-photo img{width:100%; height:100%; object-fit:cover; display:block;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--gold);
+    font-size:0.85rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    margin-bottom:1.2rem;
+  }
+  .hero h1{
+    font-size:clamp(2.2rem, 5vw, 4.2rem);
+    font-weight:600;
+    line-height:1.1;
+    max-width:18ch;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--gold);
+    font-weight:400;
+  }
+  .hero p.tagline{
+    margin-top:1.8rem;
+    font-size:1.1rem;
+    color:var(--text-dim);
+    max-width:52ch;
+  }
+  .hero-actions{
+    margin-top:2.5rem;
+    display:flex; gap:1rem; flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-block;
+    padding:0.9rem 1.8rem;
+    border-radius:2px;
+    font-size:0.95rem;
+    font-weight:500;
+    transition:transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  }
+  .btn-primary{
+    background:var(--gold);
+    color:#171410;
+  }
+  .btn-primary:hover{transform:translateY(-2px);}
+  .btn-outline{
+    border:1px solid rgba(233,230,221,0.3);
+  }
+  .btn-outline:hover{border-color:var(--gold); color:var(--gold);}
+
+  .pipeline{
+    margin-top:4rem;
+    width:100%;
+    display:flex;
+    border:1px solid rgba(233,230,221,0.12);
+    border-radius:4px;
+    overflow:hidden;
+  }
+  .stage{
+    flex:1;
+    padding:1.4rem 1.2rem;
+    border-right:1px solid rgba(233,230,221,0.12);
+    transition:background 0.25s ease;
+  }
+  .stage:last-child{border-right:none;}
+  .stage:hover{background:rgba(214,169,75,0.08);}
+  .stage .num{font-family:'IBM Plex Mono', monospace; font-size:0.75rem; color:var(--gold);}
+  .stage .label{font-size:0.95rem; margin-top:0.4rem; font-weight:500;}
+  @media (max-width:720px){
+    .pipeline{flex-direction:column;}
+    .stage{border-right:none; border-bottom:1px solid rgba(233,230,221,0.12);}
+    .stage:last-child{border-bottom:none;}
+  }
+
+  section{padding:6rem 5%;}
+  .section-label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.8rem;
+    color:var(--green);
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    margin-bottom:1rem;
+  }
+  .section-title{
+    font-size:clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight:600;
+    max-width:22ch;
+    margin-bottom:2.5rem;
+  }
+
+  #apropos{ background:var(--paper); color:var(--text-dark); }
+  #apropos .section-label{color:var(--green); text-align:center;}
+  #apropos .section-title{text-align:center;}
+  #apropos .intro-text{ max-width:66ch; margin:0 auto 3rem; font-size:1.06rem; color:#3B372F; text-align:center; }
+  .bio-blocks{ display:flex; flex-direction:column; gap:1.4rem; margin-bottom:3rem; }
+  .bio-block{ background:var(--paper-2); border-left:3px solid var(--gold); padding:1.5rem 1.7rem; }
+  .bio-block h3{ font-size:1.05rem; font-weight:600; color:#171410; margin-bottom:0.5rem; }
+  .bio-block p{ font-size:0.98rem; line-height:1.65; color:#3B372F; max-width:none; margin:0; }
+  .bio-block p + p{ margin-top:0.9rem; }
+  .role-note{ font-size:0.9rem; font-weight:600; color:var(--green); margin:1.1rem 0 0.6rem; }
+  .tmr-missions{ margin:0; padding-left:1.2rem; }
+  .tmr-missions li{ font-size:0.95rem; line-height:1.55; color:#3B372F; margin-bottom:0.4rem; }
+  .tmr-missions li:last-child{ margin-bottom:0; }
+  #apropos .skills{ justify-content:center; }
+  .skills{
+    margin-top:3rem;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:1.5rem;
+  }
+  .skill-card{ background:var(--paper-2); border-left:3px solid var(--green); padding:1.4rem; }
+  .skill-card h3{font-size:1.02rem; font-weight:600; margin-bottom:0.4rem;}
+  .skill-card p{font-size:0.9rem; color:#5C5747; max-width:none;}
+
+  #parcours{background:var(--ink-bg);}
+  .timeline{ margin-top:1rem; border-left:2px solid rgba(214,169,75,0.3); padding-left:2rem; }
+  .tl-item{ position:relative; padding-bottom:2.6rem; }
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-item::before{
+    content:""; position:absolute; left:-2.53rem; top:0.3rem;
+    width:10px; height:10px; border-radius:50%;
+    background:var(--gold);
+  }
+  .tl-date{ font-family:'IBM Plex Mono', monospace; font-size:0.8rem; color:var(--gold); }
+  .tl-item h3{font-size:1.15rem; font-weight:600; margin-top:0.3rem;}
+  .tl-item .role-org{color:var(--text-dim); font-size:0.92rem; margin-bottom:0.5rem;}
+  .tl-item ul{padding-left:1.1rem; color:var(--text-dim); font-size:0.95rem;}
+  .tl-item li{margin-bottom:0.3rem;}
+
+  #formations{background:var(--ink-bg-2);}
+  .formation-card .tag{
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--gold);
+    text-transform:uppercase; letter-spacing:0.06em;
+  }
+  .formation-card h3{ font-size:1.1rem; margin-top:0.6rem; font-weight:600; }
+  .case-card.formation-card{ padding:0; overflow:hidden; }
+  .formation-card .fc-photo{ width:100%; height:170px; object-fit:cover; display:block; }
+  .formation-card .fc-body{ padding:1.4rem 1.6rem; }
+  .formation-card .fc-logo{ width:100%; height:170px; object-fit:contain; display:block; background:#fff; padding:1.6rem; }
+
+  .case-logo{ height:36px; max-width:150px; object-fit:contain; background:#fff; padding:0.5rem 0.8rem; border-radius:4px; margin-bottom:1rem; display:inline-block; }
+
+  #projets{background:var(--ink-bg-2);}
+  .case-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2rem; margin-top:1rem; }
+  .case-card{ background:rgba(233,230,221,0.03); border:1px solid rgba(233,230,221,0.08); padding:2rem; border-radius:4px; }
+  .case-card .tag{ font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.06em; }
+  .case-card h3{ font-size:1.4rem; margin:0.6rem 0 1rem; }
+  .case-block{margin-bottom:1.2rem;}
+  .case-block h4{ font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--green); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:0.5rem; }
+  .case-block p, .case-block ul{color:var(--text-dim); font-size:0.94rem;}
+  .case-block ul{padding-left:1.1rem;}
+  .case-block li{margin-bottom:0.3rem;}
+  .note{
+    margin-top:2rem; padding:1rem 1.2rem;
+    border:1px dashed rgba(214,169,75,0.4); border-radius:4px;
+    font-size:0.88rem; color:var(--gold);
+  }
+
+  .chart-block{margin-top:3rem;}
+  .chart-heading{
+    font-family:'IBM Plex Mono', monospace; font-size:0.85rem; font-weight:500;
+    text-transform:uppercase; letter-spacing:0.04em; color:var(--gold); margin-bottom:1.2rem;
+  }
+  .chart-svg{width:100%; max-width:640px; height:auto; overflow:visible;}
+  .chart-label{ font-family:'Inter', sans-serif; font-size:11px; fill:var(--text-dark); font-weight:500; }
+  .chart-value{ font-family:'IBM Plex Mono', monospace; font-size:11px; fill:#5C5747; }
+  #apropos .chart-heading{color:var(--green);}
+
+  #rapport-pinbak{background:var(--ink-bg);}
+  .kpi-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:1.4rem; margin-top:2rem; }
+  .kpi-card{ background:rgba(233,230,221,0.03); border:1px solid rgba(233,230,221,0.08); border-radius:4px; padding:1.6rem 1.5rem; }
+  .kpi-card .kpi-label{ font-family:'IBM Plex Mono', monospace; font-size:0.76rem; color:var(--green); text-transform:uppercase; letter-spacing:0.06em; }
+  .kpi-card .kpi-value{ font-family:'Fraunces', serif; font-size:1.7rem; font-weight:600; color:var(--gold); margin-top:0.5rem; }
+  .kpi-card .kpi-sub{ font-size:0.82rem; color:var(--text-dim); margin-top:0.3rem; }
+  .pinbak-intro{ max-width:70ch; color:var(--text-dim); font-size:1rem; margin-bottom:0.5rem; }
+  .chart-legend{ display:flex; gap:1.6rem; margin-bottom:1rem; flex-wrap:wrap; }
+  .chart-legend .legend-item{ display:flex; align-items:center; gap:0.5rem; font-size:0.85rem; color:var(--text-dim); }
+  .chart-legend .legend-swatch{ width:12px; height:12px; border-radius:2px; display:inline-block; }
+  .chart-grid-2{ display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:2.5rem; margin-top:1rem; }
+  #rapport-pinbak .chart-svg{max-width:100%;}
+  #rapport-pinbak .chart-label{fill:var(--text-dim);}
+  #rapport-pinbak .chart-value{fill:var(--text-light); opacity:0.75;}
+  #rapport-pinbak .note{ color:var(--text-dim); border-color:rgba(214,169,75,0.3); }
+  #rapport-pinbak .note strong{ color:var(--gold); }
+
+  #competences-langues{background:var(--paper); color:var(--text-dark);}
+  .langtable{ margin-top:2rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:2rem; }
+  .lt-block h3{ font-size:1.05rem; margin-bottom:1rem; }
+  table{ width:100%; border-collapse:collapse; font-size:0.9rem; }
+  th,td{ text-align:left; padding:0.5rem 0.6rem; border-bottom:1px solid rgba(23,20,16,0.1); }
+  th{ font-family:'IBM Plex Mono', monospace; font-weight:500; font-size:0.78rem; text-transform:uppercase; letter-spacing:0.04em; color:#5C5747; }
+
+  #contact{ text-align:center; padding-bottom:8rem; }
+  #contact .section-title{margin:0 auto 1rem;}
+  #contact p{color:var(--text-dim); max-width:46ch; margin:0 auto 2.2rem;}
+
+  .contact-details{
+    max-width:440px;
+    margin:1.6rem auto 0;
+    display:none;
+    flex-direction:column;
+    gap:0.8rem;
+  }
+  .contact-details.open{ display:flex; animation:fadeInUp 0.3s ease; }
+  .contact-detail-item{
+    display:flex; align-items:center; gap:1rem;
+    background:rgba(233,230,221,0.05);
+    border:1px solid rgba(233,230,221,0.15);
+    border-radius:6px;
+    padding:1rem 1.3rem;
+    transition:border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+    text-align:left;
+  }
+  .contact-detail-item:hover{ border-color:var(--gold); background:rgba(214,169,75,0.08); transform:translateY(-1px); }
+  .cd-icon{
+    width:38px; height:38px; flex-shrink:0;
+    border-radius:50%;
+    background:rgba(214,169,75,0.12);
+    display:flex; align-items:center; justify-content:center;
+    font-size:1.15rem;
+  }
+  .cd-text{ display:flex; flex-direction:column; gap:0.15rem; }
+  .cd-label{ font-family:'IBM Plex Mono', monospace; font-size:0.72rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.09em; }
+  .cd-value{ font-size:0.98rem; color:var(--text-light); font-weight:500; }
+  @keyframes fadeInUp{ from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:translateY(0);} }
+  .contact-links{ display:flex; justify-content:center; gap:1.2rem; flex-wrap:wrap; }
+  .contact-meta{ margin-top:2rem; color:var(--text-dim); font-size:0.88rem; }
+  footer{ text-align:center; padding:2rem 5%; color:var(--text-dim); font-size:0.85rem; border-top:1px solid rgba(233,230,221,0.08); }
+
+  #terrain{background:var(--ink-bg);}
+  .gallery{
+    margin-top:2rem;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    gap:1.6rem;
+  }
+  .gallery-item{
+    background:rgba(233,230,221,0.03);
+    border:1px solid rgba(233,230,221,0.08);
+    border-radius:4px;
+    overflow:hidden;
+  }
+  .gallery-item img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    display:block;
+  }
+  .gallery-caption{
+    padding:1rem 1.2rem;
+  }
+  .gallery-caption .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+  }
+  .gallery-caption p{
+    margin-top:0.4rem;
+    font-size:0.9rem;
+    color:var(--text-dim);
+  }
+
+  .video-item{
+    grid-column: 1 / -1;
+    background:rgba(233,230,221,0.03);
+    border:1px solid rgba(233,230,221,0.08);
+    border-radius:4px;
+    overflow:hidden;
+  }
+  .video-item video{
+    width:100%;
+    max-height:480px;
+    display:block;
+    background:#000;
+  }
+
+  /* ===== TOPBAR ===== */
+  .topbar{
+    position:fixed; top:0; left:0; right:0; z-index:60;
+    display:flex; align-items:center; justify-content:center; gap:1.4rem;
+    flex-wrap:wrap;
+    background:var(--ink-bg-2); color:var(--text-dim);
+    border-bottom:1px solid rgba(214,169,75,0.25);
+    padding:0.6rem 3rem 0.6rem 1rem;
+    font-size:0.82rem; font-weight:500;
+    text-align:center;
+  }
+  .topbar span{ color:var(--text-light); }
+  .topbar a{ font-weight:600; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(214,169,75,0.4); }
+  .topbar a:hover{ border-bottom-color:var(--gold); }
+  .topbar-close{
+    position:absolute; right:0.8rem; top:50%; transform:translateY(-50%);
+    background:none; border:none; color:var(--text-dim); font-size:1.1rem; cursor:pointer;
+    opacity:0.7;
+  }
+  .topbar-close:hover{opacity:1; color:var(--gold);}
+  body.topbar-hidden .topbar{display:none;}
+  nav{ top:2.4rem; transition:top 0.2s ease; }
+
+  /* ===== NAV EXTRAS ===== */
+  .nav-toggle{ display:none; background:none; border:none; color:var(--text-light); font-size:1.4rem; cursor:pointer; }
+  .nav-lang{ display:flex; gap:0.4rem; margin-right:1rem; }
+  .lang-btn{ background:none; border:1px solid rgba(233,230,221,0.25); color:var(--text-dim); font-family:'IBM Plex Mono', monospace; font-size:0.72rem; padding:0.25rem 0.55rem; border-radius:2px; cursor:pointer; }
+  .lang-btn.active{ color:var(--gold); border-color:var(--gold); }
+  .nav-cta{ padding:0.6rem 1.2rem; font-size:0.85rem; white-space:nowrap; }
+  @media (max-width:900px){
+    .nav-toggle{ display:block; }
+    .nav-links{
+      position:fixed; top:5.2rem; left:0; right:0;
+      background:var(--ink-bg); border-bottom:1px solid rgba(233,230,221,0.08);
+      flex-direction:column; gap:0; padding:0.5rem 5% 1rem;
+      display:none;
+    }
+    .nav-links.open{ display:flex; }
+    .nav-links a{ padding:0.8rem 0; border-bottom:1px solid rgba(233,230,221,0.06); }
+    .nav-lang{ display:none; }
+    .nav-cta{ display:none; }
+  }
+
+  /* ===== HERO EXTRAS ===== */
+  .badge-row{ margin-top:1.8rem; display:flex; flex-wrap:wrap; gap:0.6rem; }
+  .chip{
+    font-family:'IBM Plex Mono', monospace; font-size:0.76rem;
+    padding:0.4rem 0.8rem; border-radius:20px;
+    border:1px solid rgba(214,169,75,0.35); color:var(--gold);
+    background:rgba(214,169,75,0.06);
+  }
+  .hero-photo-wrap{ position:relative; flex-shrink:0; }
+  .hero-photo{ position:relative; }
+  .float-badge{
+    position:absolute; background:var(--ink-bg-2); border:1px solid rgba(214,169,75,0.4);
+    border-radius:6px; padding:0.6rem 0.9rem; box-shadow:0 8px 24px rgba(0,0,0,0.35);
+    font-family:'IBM Plex Mono', monospace; text-align:center; line-height:1.2;
+  }
+  .float-badge .fb-num{ color:var(--gold); font-size:1.15rem; font-weight:600; }
+  .float-badge .fb-label{ color:var(--text-dim); font-size:0.68rem; text-transform:uppercase; letter-spacing:0.04em; }
+  .float-badge.fb-1{ top:14px; right:calc(100% + 14px); }
+  .float-badge.fb-2{ bottom:14px; left:calc(100% + 14px); }
+  @media (max-width:900px){ .float-badge{ display:none; } }
+
+  /* ===== POURQUOI / STATS ===== */
+  #pourquoi{ background:var(--ink-bg-2); }
+  #pourquoi .section-label, #pourquoi .section-title{ text-align:center; }
+  #pourquoi .section-label{ display:block; }
+  #pourquoi > .section-title{ margin:0 auto 2.5rem; }
+  .why-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:1.8rem; }
+  .why-card{ background:rgba(233,230,221,0.03); border:1px solid rgba(233,230,221,0.08); border-radius:6px; padding:1.8rem; }
+  .why-card .why-icon{ font-size:1.6rem; margin-bottom:0.8rem; }
+  .why-card h3{ font-size:1.1rem; margin-bottom:0.6rem; }
+  .why-card p{ color:var(--text-dim); font-size:0.94rem; }
+
+  .stats-bar{
+    margin-top:3.5rem; display:grid; grid-template-columns:repeat(auto-fit, minmax(160px,1fr));
+    gap:1.5rem; border-top:1px solid rgba(233,230,221,0.1); padding-top:2.5rem;
+  }
+  .stat-item{ text-align:center; }
+  .stat-value{ font-family:'Fraunces', serif; font-size:2.4rem; font-weight:600; color:var(--gold); }
+  .stat-label{ font-size:0.85rem; color:var(--text-dim); margin-top:0.3rem; }
+
+  /* ===== SERVICES ===== */
+  #services{ background:var(--ink-bg); }
+  .services-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:1.8rem; margin-top:1rem; }
+  .service-card{ background:rgba(233,230,221,0.03); border:1px solid rgba(233,230,221,0.08); border-radius:6px; padding:1.8rem; display:flex; flex-direction:column; }
+  .service-icon{ font-size:1.5rem; margin-bottom:0.9rem; }
+  .service-card h3{ font-size:1.1rem; margin-bottom:0.6rem; }
+  .service-card p{ color:var(--text-dim); font-size:0.92rem; flex-grow:1; }
+  .service-benefit{
+    margin-top:1.1rem; font-family:'IBM Plex Mono', monospace; font-size:0.76rem;
+    color:var(--green); border-top:1px dashed rgba(62,124,90,0.4); padding-top:0.8rem;
+  }
+  .packages-row{
+    margin-top:3rem; display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:1.2rem;
+  }
+  .package-card{
+    background:rgba(233,230,221,0.03); border:1px solid rgba(233,230,221,0.1); border-radius:6px; padding:1.4rem; text-align:center;
+  }
+  .package-card .pkg-num{ font-family:'IBM Plex Mono', monospace; color:var(--gold); font-size:0.78rem; }
+  .package-card h4{ font-size:1.02rem; margin-top:0.5rem; }
+  .package-card p{ color:var(--text-dim); font-size:0.86rem; margin-top:0.3rem; }
+  .services-cta{ margin-top:3rem; text-align:center; }
+
+  /* ===== FILTER TABS ===== */
+  .filter-tabs{ display:flex; flex-wrap:wrap; gap:0.7rem; margin-bottom:2rem; }
+  .filter-btn{
+    font-family:'IBM Plex Mono', monospace; font-size:0.8rem;
+    background:none; border:1px solid rgba(233,230,221,0.2); color:var(--text-dim);
+    padding:0.5rem 1rem; border-radius:20px; cursor:pointer; transition:all 0.15s ease;
+  }
+  .filter-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .filter-btn.active{ background:var(--gold); border-color:var(--gold); color:#171410; }
+  .case-card{ transition:opacity 0.2s ease; }
+  .case-card.hidden{ display:none; }
+
+  /* ===== TEMOIGNAGES ===== */
+  #temoignages{ background:var(--paper); color:var(--text-dark); }
+  #temoignages .section-label, #temoignages .section-title{ text-align:center; }
+  #temoignages > .section-title{ margin:0 auto 2.5rem; }
+  .testi-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:1.8rem; }
+  .testi-card{ background:var(--paper-2); border-radius:6px; padding:1.8rem; }
+  .stars{ color:var(--gold); letter-spacing:0.15em; margin-bottom:1rem; }
+  .testi-card p.quote{ color:#3B372F; font-size:0.96rem; font-style:italic; margin-bottom:1.2rem; }
+  .testi-author{ font-weight:600; font-size:0.92rem; }
+  .testi-role{ color:#5C5747; font-size:0.82rem; }
+  .testi-disclaimer{ margin-top:2rem; text-align:center; font-size:0.82rem; color:#5C5747; }
+
+  /* ===== BLOG ===== */
+  #blog{ background:var(--ink-bg-2); }
+  .blog-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:1.8rem; margin-top:1rem; }
+  .blog-card{ background:rgba(233,230,221,0.03); border:1px solid rgba(233,230,221,0.08); border-radius:6px; padding:1.6rem; }
+  .blog-card .tag{ font-family:'IBM Plex Mono', monospace; font-size:0.74rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.06em; }
+  .blog-card h3{ font-size:1.08rem; margin:0.7rem 0 1rem; }
+  .blog-card a{ font-family:'IBM Plex Mono', monospace; font-size:0.85rem; color:var(--green); }
+  .blog-card a:hover{ color:var(--gold); }
+
+  /* ===== CTA BANNER ===== */
+  .cta-banner{
+    background:var(--ink-bg-2);
+    border-top:1px solid rgba(214,169,75,0.15);
+    border-bottom:1px solid rgba(214,169,75,0.15);
+    text-align:center; padding:5rem 5%;
+  }
+  .cta-banner h2{ font-size:clamp(1.6rem,3vw,2.2rem); max-width:26ch; margin:0 auto 1.2rem; }
+  .cta-banner p{ color:var(--text-dim); max-width:50ch; margin:0 auto 2rem; }
+
+  /* ===== CONTACT FORM ===== */
+  .contact-form{ max-width:560px; margin:2.5rem auto 0; text-align:left; display:flex; flex-direction:column; gap:1.1rem; }
+  .form-row{ display:flex; gap:1rem; flex-wrap:wrap; }
+  .form-row .form-field{ flex:1; min-width:220px; }
+  .form-field label{ display:block; font-family:'IBM Plex Mono', monospace; font-size:0.76rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:0.4rem; }
+  .form-field input, .form-field textarea{
+    width:100%; background:rgba(233,230,221,0.05); border:1px solid rgba(233,230,221,0.18);
+    border-radius:4px; padding:0.75rem 0.9rem; color:var(--text-light); font-family:'Inter', sans-serif; font-size:0.95rem;
+  }
+  .form-field input:focus, .form-field textarea:focus{ outline:none; border-color:var(--gold); }
+  .form-field textarea{ resize:vertical; min-height:110px; }
+  .urgent-check{ display:flex; align-items:center; gap:0.6rem; font-size:0.9rem; color:var(--text-dim); }
+  .urgent-check input{ width:auto; }
+  .form-note{ font-size:0.78rem; color:var(--text-dim); text-align:center; }
+  .contact-form .btn{ align-self:center; margin-top:0.5rem; border:none; cursor:pointer; }
+
+  /* ===== FOOTER ===== */
+  footer{ text-align:left; padding:4rem 5% 2rem; }
+  .footer-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:2.5rem; max-width:1100px; margin:0 auto 2.5rem; }
+  .footer-col h4{ font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:1rem; }
+  .footer-col p, .footer-col a{ color:var(--text-dim); font-size:0.9rem; display:block; margin-bottom:0.5rem; }
+  .footer-col a:hover{ color:var(--gold); }
+  .footer-brand{ font-family:'Fraunces', serif; font-size:1.15rem; color:var(--text-light); margin-bottom:0.6rem; }
+  .social-icons{ display:flex; gap:0.8rem; margin-top:0.8rem; }
+  .social-icons a{ width:34px; height:34px; border-radius:50%; border:1px solid rgba(233,230,221,0.2); display:flex; align-items:center; justify-content:center; font-size:0.85rem; margin:0; }
+  .footer-bottom{ text-align:center; padding-top:2rem; border-top:1px solid rgba(233,230,221,0.08); font-size:0.82rem; color:var(--text-dim); }
+
+  /* ===== MODAL ===== */
+  .modal-overlay{
+    position:fixed; inset:0; background:rgba(0,0,0,0.6); z-index:200;
+    display:none; align-items:center; justify-content:center; padding:1.5rem;
+  }
+  .modal-overlay.open{ display:flex; }
+  .modal-box{
+    background:var(--ink-bg-2); border:1px solid rgba(214,169,75,0.35); border-radius:8px;
+    max-width:420px; width:100%; padding:2.2rem; position:relative; text-align:center;
+  }
+  .modal-close{ position:absolute; top:0.8rem; right:1rem; background:none; border:none; color:var(--text-dim); font-size:1.3rem; cursor:pointer; }
+  .modal-box .modal-icon{ font-size:2rem; margin-bottom:1rem; }
+  .modal-box h3{ font-size:1.25rem; margin-bottom:0.8rem; }
+  .modal-box p{ color:var(--text-dim); font-size:0.92rem; margin-bottom:1.4rem; }
+  .modal-box .form-field{ margin-bottom:1rem; text-align:left; }
+  .modal-box .btn{ width:100%; border:none; cursor:pointer; }
+
+  /* ===== COOKIE BANNER ===== */
+  .cookie-banner{
+    position:fixed; left:1rem; right:1rem; bottom:1rem; z-index:150;
+    background:var(--ink-bg-2); border:1px solid rgba(233,230,221,0.12); border-radius:8px;
+    padding:1.2rem 1.4rem; display:none; align-items:center; gap:1.2rem; flex-wrap:wrap;
+    max-width:640px; margin:0 auto; box-shadow:0 10px 30px rgba(0,0,0,0.4);
+  }
+  .cookie-banner.open{ display:flex; }
+  .cookie-banner p{ flex:1; min-width:200px; font-size:0.86rem; color:var(--text-dim); margin:0; }
+  .cookie-actions{ display:flex; gap:0.7rem; }
+  .cookie-actions button{
+    font-family:'IBM Plex Mono', monospace; font-size:0.8rem; padding:0.5rem 1rem;
+    border-radius:4px; cursor:pointer;
+  }
+  .cookie-accept{ background:var(--gold); border:none; color:#171410; }
+  .cookie-refuse{ background:none; border:1px solid rgba(233,230,221,0.25); color:var(--text-dim); }
+
+  /* ===== BACK TO TOP ===== */
+  .back-to-top{
+    position:fixed; right:1.4rem; bottom:1.4rem; z-index:140;
+    width:44px; height:44px; border-radius:50%; background:var(--gold); color:#171410;
+    border:none; font-size:1.2rem; cursor:pointer; display:none; align-items:center; justify-content:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.35);
+  }
+  .back-to-top.show{ display:flex; }
+
+</style>
+</head>
+<body>
+
+<div class="topbar" id="topbar">
+  <span>📍 Disponible pour un poste ou une mission commerciale — Kinshasa, RDC</span>
+  <a href="https://wa.me/243819946910" target="_blank" class="topbar-call">💬 +243 819 94 69 10</a>
+  <button class="topbar-close" onclick="document.body.classList.add('topbar-hidden'); if(window.positionNav) positionNav();" aria-label="Fermer">×</button>
+</div>
+
+<nav>
+  <div class="nav-name">G. Folo Bilambo</div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="#apropos">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#etudes-cas">Études de cas</a>
+    <a href="#rapport-pinbak">Rapport annuel</a>
+    <a href="#terrain">Terrain</a>
+    <a href="#blog">Ressources</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-lang">
+    <button type="button" class="lang-btn active">FR</button>
+    <button type="button" class="lang-btn" title="Version anglaise à venir" onclick="alert('La version anglaise de ce portfolio arrive bientôt.')">EN</button>
+  </div>
+  <a href="https://wa.me/243819946910" target="_blank" class="btn btn-primary nav-cta">💬 WhatsApp</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <div class="eyebrow">Territory Manager Representative — Pinbak Services, Kinshasa</div>
+    <h1>Ouvrir des marchés, <em>construire</em> des équipes qui vendent.</h1>
+    <p class="tagline">Gérard Folo Bilambo — plus de 10 ans dans le développement commercial en RDC : prospection B2B, management d'équipes de vente et pilotage de projets stratégiques pour des partenaires comme CILU et British American Tobacco.</p>
+    <div class="hero-actions">
+      <a href="#etudes-cas" class="btn btn-primary">Voir mes études de cas</a>
+      <a href="#contact" class="btn btn-outline">Me contacter</a>
+    </div>
+    <div class="badge-row">
+      <span class="chip">Développement commercial</span>
+      <span class="chip">Management d'équipe</span>
+      <span class="chip">Mobile Money</span>
+      <span class="chip">Analyse de données</span>
+      <span class="chip">Conformité KYC</span>
+    </div>
+  </div>
+  <div class="hero-photo-wrap">
+    <div class="hero-photo">
+    <img src="assets/img-01.webp" alt="Gérard Folo Bilambo" fetchpriority="high" decoding="async">
+  </div>
+    <div class="float-badge fb-1">
+      <div class="fb-num">10+</div>
+      <div class="fb-label">Ans d'expérience</div>
+    </div>
+    <div class="float-badge fb-2">
+      <div class="fb-num">3</div>
+      <div class="fb-label">Grands comptes gérés</div>
+    </div>
+  </div>
+
+  <div class="pipeline">
+    <div class="stage"><div class="num">01</div><div class="label">Prospection</div></div>
+    <div class="stage"><div class="num">02</div><div class="label">Qualification</div></div>
+    <div class="stage"><div class="num">03</div><div class="label">Négociation</div></div>
+    <div class="stage"><div class="num">04</div><div class="label">Closing</div></div>
+  </div>
+</section>
+
+<section id="pourquoi">
+  <div class="section-label">Pourquoi moi</div>
+  <h2 class="section-title">Trois raisons de me faire confiance</h2>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">🧭</div>
+      <h3>Expérience terrain</h3>
+      <p>Plus de 10 ans à construire des ventes sur le terrain à Kinshasa — du dépôt de boissons à la gestion de comptes stratégiques comme CILU, British American Tobacco et JTI. Je connais les réalités du marché congolais, pas seulement la théorie commerciale.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🤝</div>
+      <h3>Portefeuille de comptes stratégiques</h3>
+      <p>Pilotage de projets pour de grands comptes multisectoriels (ciment, tabac, télécoms, banques) et suivi d'un réseau d'agents Mobile Money (M-Pesa, Orange Money, Airtel Money, Afrimoney) sur deux zones commerciales de Kinshasa.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">📊</div>
+      <h3>Rigueur data &amp; conformité</h3>
+      <p>Suivi des KPIs de vente, tableaux de bord Excel, analyse et consolidation des rapports mensuels PINBAK, et application stricte des procédures KYC sur le terrain. Une approche commerciale qui reste mesurable et documentée.</p>
+    </div>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-value">10+</div>
+      <div class="stat-label">Ans d'expérience commerciale</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">3</div>
+      <div class="stat-label">Grands comptes pilotés (CILU, BAT, JTI)</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">2</div>
+      <div class="stat-label">Zones commerciales couvertes (Tshangu &amp; Lukunga)</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">4</div>
+      <div class="stat-label">Opérateurs Mobile Money suivis</div>
+    </div>
+  </div>
+</section>
+
+<section id="apropos">
+  <div class="section-label">À propos</div>
+  <h2 class="section-title">Un parcours commercial construit sur le terrain</h2>
+  <p class="intro-text">Un parcours construit étape par étape, entre formation académique solide et expériences de terrain complémentaires, aujourd'hui au service du développement commercial de Pinbak Services.</p>
+
+  <div class="bio-blocks">
+    <div class="bio-block">
+      <h3>🎓 Formation</h3>
+      <p>Titulaire d'un diplôme Bac+5 en Sciences économiques et de gestion (option Gestion commerciale &amp; Marketing) de l'Université de Kinshasa, j'ai bâti mon expertise à la croisée de la théorie économique et de la pratique commerciale de terrain — un socle solide qui structure aujourd'hui l'ensemble de mon approche du développement des affaires.</p>
+    </div>
+
+    <div class="bio-block">
+      <h3>🧭 Parcours professionnel</h3>
+      <p>Mon parcours s'est construit progressivement, au fil de plusieurs expériences complémentaires au sein de différentes entreprises. J'ai débuté par la gestion complète d'un dépôt de boissons pendant huit ans, poste qui m'a permis d'acquérir une maîtrise fine des mécaniques d'approvisionnement, de gestion des stocks, de fidélisation clientèle et d'animation d'un réseau de vente en environnement concurrentiel. J'ai ensuite occupé une fonction d'assistant manager, renforçant mes compétences en coordination d'équipes et en pilotage opérationnel, avant de rejoindre Francophonie Sans Frontière en tant que Chargé de Protocole, où j'ai développé une rigueur organisationnelle appliquée à la gestion d'activités et d'événements.</p>
+      <p>À cela s'ajoute une solide expérience de terrain dans l'écosystème du <strong>mobile money</strong> (M-Pesa, Orange Money, Airtel Money, Afrimoney), acquise à travers le suivi d'un réseau d'agents partenaires : ouverture de comptes, opérations de dépôt et de retrait, et visites terrain régulières pour garantir la conformité et la qualité de service.</p>
+    </div>
+
+    <div class="bio-block">
+      <h3>💼 Poste actuel — Territory Manager Representative, Pinbak Services</h3>
+      <p>Depuis octobre 2022, j'occupe le poste de Territory Manager Representative chez Pinbak Services, où je pilote le développement commercial et le management d'équipes sur plusieurs zones stratégiques de Kinshasa (Tshangu et Lukunga). Ma pratique s'articule autour de trois axes structurants : une méthodologie de prospection rigoureuse et mesurable, un dispositif de formation continue destiné à professionnaliser durablement les équipes commerciales, et une logique de partenariat orientée vers la construction d'une présence pérenne — et non simplement transactionnelle — sur le marché. Cette approche m'a conduit à collaborer avec des acteurs majeurs des secteurs bancaire, des télécommunications et de la distribution, tout en assurant le déploiement opérationnel de projets stratégiques multi-partenaires.</p>
+      <p>Mon rôle est de porter le développement des ventes sur mon secteur géographique, en étant responsable d'un portefeuille de clients et de l'atteinte des objectifs commerciaux fixés.</p>
+      <div class="role-note">Mes missions principales</div>
+      <ul class="tmr-missions">
+        <li>Prospecter de nouveaux clients et développer le chiffre d'affaires du secteur.</li>
+        <li>Fidéliser les clients existants en entretenant une relation commerciale régulière.</li>
+        <li>Présenter et vendre les produits et services de l'entreprise sur le terrain.</li>
+        <li>Négocier les conditions commerciales avec les partenaires et points de vente.</li>
+        <li>Suivre les performances du secteur et analyser les résultats obtenus.</li>
+        <li>Effectuer une veille sur la concurrence et les évolutions du marché.</li>
+        <li>Collaborer avec les équipes internes (marketing, service client, logistique) pour répondre aux besoins des clients.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="skills">
+    <div class="skill-card">
+      <h3>Développement commercial</h3>
+      <p>Identification d'opportunités de croissance, partenariats stratégiques, ouverture de nouveaux points de vente.</p>
+    </div>
+    <div class="skill-card">
+      <h3>Management d'équipe</h3>
+      <p>Recrutement, formation et animation d'équipes commerciales sur plusieurs zones.</p>
+    </div>
+    <div class="skill-card">
+      <h3>Prospection &amp; acquisition</h3>
+      <p>Acquisition de nouveaux clients dans les secteurs banques, télécommunications et distribution.</p>
+    </div>
+    <div class="skill-card">
+      <h3>Pilotage de projets</h3>
+      <p>Élaboration et mise en œuvre de projets commerciaux stratégiques, du diagnostic au déploiement.</p>
+    </div>
+    <div class="skill-card">
+      <h3>Mobile Money &amp; inclusion financière</h3>
+      <p>Suivi d'un réseau d'agents M-Pesa, Orange Money, Airtel Money et Afrimoney : ouverture de comptes, dépôts, retraits et visites terrain.</p>
+    </div>
+    <div class="skill-card">
+      <h3>Analyse de données &amp; reporting commercial</h3>
+      <p>Suivi des KPIs de vente, construction de tableaux de bord Excel et analyse de la performance du secteur et de la concurrence pour orienter les décisions commerciales. Formation certifiante en analyse de données (UPB).</p>
+    </div>
+  </div>
+
+  <div class="note">📊 Résultats d'analyse de données à intégrer — donne-moi 2 ou 3 exemples concrets (ex : "tableau de bord Excel suivant X points de vente", "analyse ayant permis d'identifier Y % de croissance sur tel secteur", "reporting mensuel réduisant le délai de suivi de Z jours") et je les transforme en un bloc de résultats chiffrés dans cette section.</div>
+
+  <div class="chart-block">
+    <h3 class="chart-heading">Répartition de l'expérience professionnelle (en années)</h3>
+    <svg viewBox="0 0 640 190" xmlns="http://www.w3.org/2000/svg" class="chart-svg">
+      <text x="0" y="16" class="chart-label">Gérant &amp; Commercial — Dépôt Boisson DADA</text>
+      <rect x="0" y="24" width="380" height="14" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+      <rect x="0" y="24" width="380" height="14" rx="3" fill="var(--gold)"></rect>
+      <text x="388" y="35" class="chart-value">8,4 ans</text>
+
+      <text x="0" y="66" class="chart-label">Assistant Manager — SuccèsFactory</text>
+      <rect x="0" y="74" width="380" height="14" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+      <rect x="0" y="74" width="22" height="14" rx="3" fill="var(--green)"></rect>
+      <text x="30" y="85" class="chart-value">0,5 an</text>
+
+      <text x="0" y="116" class="chart-label">Chargé de Protocole — Francophonie Sans Frontière</text>
+      <rect x="0" y="124" width="380" height="14" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+      <rect x="0" y="124" width="90" height="14" rx="3" fill="var(--green)"></rect>
+      <text x="98" y="135" class="chart-value">2 ans</text>
+
+      <text x="0" y="166" class="chart-label">Territory Manager Representative — Pinbak Services (en cours)</text>
+      <rect x="0" y="174" width="380" height="14" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+      <rect x="0" y="174" width="171" height="14" rx="3" fill="var(--gold)"></rect>
+      <text x="179" y="185" class="chart-value">3,8 ans</text>
+    </svg>
+  </div>
+</section>
+
+<section id="parcours">
+  <div class="section-label">Parcours</div>
+  <h2 class="section-title">Expérience professionnelle</h2>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-date">Octobre 2022 — Présent</div>
+      <h3>Territory Manager Representative</h3>
+      <div class="role-org">Pinbak Services — Zones Tshangu &amp; Lukunga, Kinshasa</div>
+      <ul>
+        <li>Identification et exploitation d'opportunités de croissance, développement de partenariats stratégiques.</li>
+        <li>Recrutement, formation et animation d'une équipe commerciale.</li>
+        <li>Ouverture de plusieurs points de vente à Kinshasa ; pilotage des projets CILU et B.A.T / C.D.D.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Novembre 2021 — Novembre 2023</div>
+      <h3>Chargé de Protocole / Logistique</h3>
+      <div class="role-org">Francophonie Sans Frontière</div>
+      <ul>
+        <li>Planification et coordination logistique des activités et événements.</li>
+        <li>Gestion des ressources matérielles et suivi des approvisionnements.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Juillet — Décembre 2020</div>
+      <h3>Assistant Manager</h3>
+      <div class="role-org">SuccèsFactory</div>
+      <ul>
+        <li>Coordination des activités commerciales, support à la gestion des équipes et des ventes.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">2012 — Mai 2020</div>
+      <h3>Gérant &amp; Commercial</h3>
+      <div class="role-org">Dépôt Boisson DADA, Lemba Super</div>
+      <ul>
+        <li>Gestion des ventes et des approvisionnements sur 8 ans.</li>
+        <li>Développement et fidélisation de la clientèle, supervision de l'équipe de vente.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-label" style="margin-top:3rem;">Stages académiques</div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-date">Octobre — Novembre 2021</div>
+      <h3>Stage en Contrôle de gestion &amp; audit</h3>
+      <div class="role-org">Université de Kinshasa</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Juillet — Septembre 2018</div>
+      <h3>Stage — Service administratif et commercial</h3>
+      <div class="role-org">Gécamines SA</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Mars — Avril 2018</div>
+      <h3>Stage — Bâtiment administratif</h3>
+      <div class="role-org">Université de Kinshasa</div>
+    </div>
+  </div>
+</section>
+
+<section id="formations">
+  <div class="section-label">Formation continue</div>
+  <h2 class="section-title">Formations complémentaires</h2>
+
+  <div class="case-grid">
+    <div class="case-card formation-card">
+      <img src="assets/img-02.webp" alt="Certificat de formation Leadership — MAYA Akademia" class="fc-photo" loading="lazy" decoding="async">
+      <div class="fc-body">
+        <div class="tag">MAYA Akademia</div>
+        <h3>Leadership et gestion de projets professionnels</h3>
+      </div>
+    </div>
+    <div class="case-card formation-card">
+      <img class="fc-logo" src="assets/img-03.webp" alt="Logo CILU" loading="lazy" decoding="async">
+      <div class="fc-body">
+        <div class="tag">CILU Academia</div>
+        <h3>Commercial et administration des ventes</h3>
+      </div>
+    </div>
+    <div class="case-card formation-card">
+      <img class="fc-logo" src="assets/img-04.webp" alt="Logo British American Tobacco" loading="lazy" decoding="async">
+      <div class="fc-body">
+        <div class="tag">British American Tobacco (BAT)</div>
+        <h3>Gestion des unités commerciales</h3>
+      </div>
+    </div>
+    <div class="case-card formation-card">
+      <div class="fc-body">
+        <div class="tag">AUF RDC</div>
+        <h3>Enjeux de la francophonie dans le monde</h3>
+      </div>
+    </div>
+    <div class="case-card formation-card">
+      <div class="fc-body">
+        <div class="tag">Formation continue</div>
+        <h3>Divers modules en développement personnel et commercial</h3>
+      </div>
+    </div>
+    <div class="case-card formation-card">
+      <img src="assets/img-05.webp" alt="Certificat de formation Analyse de données — UPB" class="fc-photo" loading="lazy" decoding="async">
+      <div class="fc-body">
+        <div class="tag">Formation continue</div>
+        <h3>Analyse de données</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-label">Services</div>
+  <h2 class="section-title">Ce que j'apporte à une équipe commerciale</h2>
+  <p class="pinbak-intro">Du diagnostic d'un secteur commercial jusqu'au pilotage terrain au quotidien, voici comment je peux contribuer à la croissance de votre réseau de vente.</p>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🚀</div>
+      <h3>Développement de portefeuille clients</h3>
+      <p>Prospection B2B, identification de nouveaux points de vente et négociation des conditions commerciales avec partenaires et distributeurs.</p>
+      <div class="service-benefit">Plusieurs points de vente ouverts à Kinshasa</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">👥</div>
+      <h3>Management &amp; structuration d'équipes</h3>
+      <p>Recrutement, formation et animation d'équipes commerciales sur plusieurs zones géographiques, avec suivi individualisé des performances.</p>
+      <div class="service-benefit">Équipes recrutées, formées et déployées sur le terrain</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📌</div>
+      <h3>Pilotage de projets commerciaux</h3>
+      <p>Élaboration et déploiement de projets stratégiques multi-partenaires (grande distribution, tabac, télécoms) du diagnostic jusqu'au suivi terrain.</p>
+      <div class="service-benefit">Projets menés pour CILU, BAT et JTI</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📶</div>
+      <h3>Supervision réseau Mobile Money</h3>
+      <p>Suivi d'un réseau d'agents (M-Pesa, Orange Money, Airtel Money, Afrimoney) : ouverture de comptes, gestion du flottant, conformité KYC.</p>
+      <div class="service-benefit">Réseau d'agents mieux structuré et suivi</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📈</div>
+      <h3>Reporting &amp; performance commerciale</h3>
+      <p>Construction de tableaux de bord Excel, suivi des KPIs de vente, consolidation et analyse des rapports mensuels (commissions, charges, résultat net).</p>
+      <div class="service-benefit">Résultat net PINBAK positif sur 9 mois analysés</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <h3>Gestion opérationnelle &amp; autonomie</h3>
+      <p>Capacité éprouvée à porter un projet de bout en bout : cofondateur de ML Africas, un salon de coiffure toujours actif après plusieurs années.</p>
+      <div class="service-benefit">Entreprise autonome et pérenne</div>
+    </div>
+  </div>
+
+  <div class="packages-row">
+    <div class="package-card">
+      <div class="pkg-num">01</div>
+      <h4>Poste salarié</h4>
+      <p>Intégration durable au sein de votre équipe commerciale</p>
+    </div>
+    <div class="package-card">
+      <div class="pkg-num">02</div>
+      <h4>Mission ponctuelle</h4>
+      <p>Renfort commercial pour une période ou un projet défini</p>
+    </div>
+    <div class="package-card">
+      <div class="pkg-num">03</div>
+      <h4>Consulting terrain</h4>
+      <p>Diagnostic et structuration d'un réseau de vente ou d'agents</p>
+    </div>
+    <div class="package-card">
+      <div class="pkg-num">04</div>
+      <h4>Partenariat commercial</h4>
+      <p>Collaboration ciblée sur l'ouverture d'un secteur ou marché</p>
+    </div>
+  </div>
+
+  <div class="services-cta">
+    <a href="#contact" class="btn btn-primary">Discutons de votre besoin</a>
+  </div>
+</section>
+
+<section id="etudes-cas">
+  <div class="section-label">Études de cas</div>
+  <h2 class="section-title">Des résultats concrets sur le terrain</h2>
+  <p class="pinbak-intro">Exemples représentatifs de missions menées pour différents comptes et secteurs à Kinshasa.</p>
+
+  <div class="filter-tabs">
+    <button type="button" class="filter-btn active" data-filter="tous">Tous</button>
+    <button type="button" class="filter-btn" data-filter="grande-distribution">Grande distribution</button>
+    <button type="button" class="filter-btn" data-filter="telecoms-banques">Télécoms &amp; Banques</button>
+    <button type="button" class="filter-btn" data-filter="mobile-money">Mobile Money</button>
+    <button type="button" class="filter-btn" data-filter="entrepreneuriat">Entrepreneuriat</button>
+  </div>
+
+  <div class="case-grid">
+    <div class="case-card" data-category="grande-distribution">
+      <img class="case-logo" src="assets/img-03.webp" alt="Logo CILU" loading="lazy" decoding="async">
+      <div class="tag">Ciment — Kinshasa</div>
+      <h3>Projet CILU</h3>
+      <div class="case-block">
+        <h4>Contexte</h4>
+        <p>Développement commercial pour CILU, dans le cadre de mon rôle de Regional Manager chez Pinbak Services sur les zones Tshangu &amp; Lukunga.</p>
+      </div>
+      <div class="case-block">
+        <h4>Actions menées</h4>
+        <ul>
+          <li>Recrutement et formation d'une équipe commerciale dédiée.</li>
+          <li>Structuration de la prospection et identification de nouveaux points de vente.</li>
+          <li>Coordination avec les équipes CILU pour le déploiement sur le terrain.</li>
+          <li>Visites terrain régulières pour le suivi des points de vente.</li>
+        </ul>
+      </div>
+      <div class="case-block">
+        <h4>Résultat</h4>
+        <p>Ouverture de plusieurs points de vente à Kinshasa, renforçant la présence de CILU sur le marché local.</p>
+      </div>
+    </div>
+
+    <div class="case-card" data-category="telecoms-banques">
+      <img class="case-logo" src="assets/img-04.webp" alt="Logo British American Tobacco" loading="lazy" decoding="async">
+      <div class="tag">Télécoms, banques &amp; distribution</div>
+      <h3>Projet B.A.T / C.D.D</h3>
+      <div class="case-block">
+        <h4>Contexte</h4>
+        <p>Pilotage d'un projet stratégique pour British American Tobacco et un second volet (C.D.D), dans le cadre de mes fonctions de Business Development Manager.</p>
+      </div>
+      <div class="case-block">
+        <h4>Actions menées</h4>
+        <ul>
+          <li>Identification de nouveaux marchés et partenariats stratégiques.</li>
+          <li>Acquisition de nouveaux clients dans les secteurs banques, télécommunications et distribution.</li>
+          <li>Formation complémentaire en gestion des unités commerciales (BAT).</li>
+          <li>Visites terrain pour le suivi logistique et commercial.</li>
+        </ul>
+      </div>
+      <div class="case-block">
+        <h4>Résultat</h4>
+        <p>Diversification du portefeuille clients et renforcement de la présence de l'entreprise sur le marché.</p>
+      </div>
+    </div>
+    <div class="case-card" data-category="grande-distribution">
+      <img class="case-logo" src="assets/img-06.webp" alt="Logo JTI" loading="lazy" decoding="async">
+      <div class="tag">Tabac — Kinshasa</div>
+      <h3>Projet JTI</h3>
+      <div class="case-block">
+        <h4>Contexte</h4>
+        <p>Développement commercial pour JTI (Japan Tobacco International), dans le cadre de mes fonctions au sein de Pinbak Services.</p>
+      </div>
+      <div class="case-block">
+        <h4>Actions menées</h4>
+        <ul>
+          <li>Structuration de la présence commerciale sur les zones couvertes.</li>
+          <li>Coordination avec les équipes JTI pour le suivi du déploiement.</li>
+          <li>Visites terrain régulières auprès des points de vente.</li>
+        </ul>
+      </div>
+      <div class="case-block">
+        <h4>Résultat</h4>
+        <p>Renforcement de la présence de JTI sur le marché local de Kinshasa.</p>
+      </div>
+    </div>
+
+    <div class="case-card" data-category="telecoms-banques">
+      <img class="case-logo" src="assets/img-07.webp" alt="Logo FirstBank" loading="lazy" decoding="async">
+      <div class="tag">Télécommunications &amp; Banques</div>
+      <h3>Acquisition Télécoms &amp; Banques</h3>
+      <div class="case-block">
+        <h4>Contexte</h4>
+        <p>Prospection et développement de partenariats auprès d'acteurs des secteurs bancaire et des télécommunications, pour le compte de Pinbak Services.</p>
+      </div>
+      <div class="case-block">
+        <h4>Activités secteur télécom</h4>
+        <ul>
+          <li>Supervision des ventes d'offres mobiles, Internet et services associés.</li>
+          <li>Suivi des procédures d'activation et de gestion des abonnements.</li>
+          <li>Coordination des interventions techniques si nécessaire.</li>
+          <li>Disponibilité des produits et équipements sur les points de vente.</li>
+        </ul>
+      </div>
+      <div class="case-block">
+        <h4>Activités secteur bancaire</h4>
+        <ul>
+          <li>Supervision des opérations bancaires quotidiennes.</li>
+          <li>Ouverture de comptes clients et accompagnement à la souscription.</li>
+          <li>Conformité aux procédures KYC et de lutte contre le blanchiment.</li>
+          <li>Développement des ventes de produits financiers (épargne, crédit, assurance).</li>
+          <li>Accompagnement des conseillers dans la gestion de leur portefeuille clients.</li>
+        </ul>
+      </div>
+      <div class="case-block">
+        <h4>Résultat</h4>
+        <p>Diversification du portefeuille clients et élargissement de la présence de l'entreprise sur ces deux secteurs.</p>
+      </div>
+    </div>
+
+    <div class="case-card" data-category="mobile-money">
+      <img class="case-logo" src="assets/img-08.webp" alt="Logo Vodacom M-Pesa" loading="lazy" decoding="async">
+      <div class="tag">Mobile Money — Kinshasa &amp; environs</div>
+      <h3>Expérience terrain Mobile Money : M-Pesa, Orange Money, Airtel Money &amp; Afrimoney</h3>
+      <div class="case-block">
+        <h4>Contexte</h4>
+        <p>Dans le cadre de mes missions de développement commercial, j'ai accompagné et supervisé un réseau d'agents partenaires opérant sur les principales plateformes de mobile money actives en RDC : M-Pesa, Orange Money, Airtel Money et Afrimoney. Cette activité s'inscrit dans une logique de bancarisation de proximité et d'inclusion financière, au plus près des points de vente.</p>
+      </div>
+      <div class="case-block">
+        <h4>Activités menées sur le terrain</h4>
+        <ul>
+          <li><strong>Ouverture de comptes</strong> — accompagnement des clients dans la souscription et l'activation de leurs comptes mobile money, avec vérification des pièces d'identité et respect des procédures KYC.</li>
+          <li><strong>Dépôt</strong> — supervision des opérations de dépôt (cash-in) auprès des agents, contrôle de la traçabilité des transactions et de la disponibilité de la liquidité.</li>
+          <li><strong>Retrait</strong> — encadrement des opérations de retrait (cash-out), avec vérification de la conformité des procédures de sécurité et de la satisfaction client.</li>
+          <li><strong>Visites terrain des agents partenaires</strong> — tournées régulières auprès des points d'agents pour évaluer la conformité opérationnelle, la disponibilité du flottant, la qualité de service et identifier les besoins de formation ou de réapprovisionnement.</li>
+        </ul>
+      </div>
+      <div class="case-block">
+        <h4>Résultat</h4>
+        <p>Un réseau d'agents mobile money mieux structuré et suivi, une meilleure conformité des opérations sur le terrain, et une expérience concrète des enjeux opérationnels propres aux services financiers digitaux (KYC, gestion de la liquidité, service client).</p>
+      </div>
+    </div>
+
+    <div class="case-card" data-category="entrepreneuriat">
+      <div class="tag">Entrepreneuriat — Kinshasa</div>
+      <h3>Salon de coiffure ML Africas</h3>
+      <img class="case-photo" src="assets/img-09.webp" alt="Intérieur du salon ML Africa" loading="lazy" decoding="async">
+      <div class="case-block">
+        <h4>Contexte</h4>
+        <p>Cofondateur de ML Africas, un salon de coiffure basé à Kinshasa, en activité depuis 3 à 5 ans à ce jour — un projet mené en parallèle de mon parcours en développement commercial.</p>
+      </div>
+      <div class="case-block">
+        <h4>Actions menées</h4>
+        <ul>
+          <li>Structuration de l'offre de services et positionnement du salon.</li>
+          <li>Gestion opérationnelle quotidienne (accueil, planning, qualité de service).</li>
+          <li>Pilotage administratif et financier de l'activité.</li>
+          <li>Fidélisation d'une clientèle régulière et développement du bouche-à-oreille local.</li>
+        </ul>
+      </div>
+      <div class="case-block">
+        <h4>Résultat</h4>
+        <p>Une entreprise pérenne, toujours active plusieurs années après son lancement — une preuve concrète de ma capacité à porter un projet entrepreneurial de bout en bout, de la création à la gestion durable.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-label" style="margin-top:3rem;">Réalisations ML Africa</div>
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="assets/img-10.webp" alt="Communication ML Africa — coiffure africaine" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Communication</div>
+        <p>Visuel promotionnel du salon ML Africa — coiffure africaine authentique.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-11.webp" alt="Communication ML Africa — coupe homme" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Communication</div>
+        <p>Visuel promotionnel dédié à la coupe homme, précision et savoir-faire.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-09.webp" alt="Intérieur du salon ML Africa" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Sur place</div>
+        <p>Intérieur du salon ML Africa, en pleine prestation cliente.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-12.webp" alt="Moment de vie du salon ML Africa" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Vie du salon</div>
+        <p>Moment de convivialité au sein de l'équipe ML Africa.</p>
+      </div>
+    </div>
+    <div class="gallery-item video-item">
+      <video controls preload="none" poster="assets/poster-01.webp">
+        <source src="assets/video-01.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la lecture vidéo.
+      </video>
+      <div class="gallery-caption">
+        <div class="tag">Vidéo</div>
+        <p>Extrait vidéo du salon ML Africa.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">💡 Formulations générales pour l'instant — dis-moi quand tu as des chiffres précis (points de vente ouverts, clients acquis, CA généré, % d'objectifs) et je les intègre pour renforcer chaque section.</div>
+</section>
+
+
+<section id="rapport-pinbak">
+  <div class="section-label">Analyse annuelle</div>
+  <h2 class="section-title">Rapport PINBAK — Analyse annuelle 2025</h2>
+  <p class="pinbak-intro">Au-delà du terrain, j'assure aussi la consolidation et l'analyse des données commerciales de PINBAK. Synthèse ci-dessous des rapports mensuels de commissions et charges (janvier à septembre 2025, en CDF) — 9 des 12 mois de l'exercice.</p>
+
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">Total commissions</div>
+      <div class="kpi-value">24 185 902 CDF</div>
+      <div class="kpi-sub">Cumul 9 mois</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total charges</div>
+      <div class="kpi-value">21 845 250 CDF</div>
+      <div class="kpi-sub">Cumul 9 mois</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Résultat net</div>
+      <div class="kpi-value">2 340 652 CDF</div>
+      <div class="kpi-sub">Positif malgré 2 mois déficitaires</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Moyenne mensuelle</div>
+      <div class="kpi-value">260 072 CDF</div>
+      <div class="kpi-sub">Résultat moyen / mois</div>
+    </div>
+  </div>
+
+  <div class="chart-grid-2">
+    <div class="chart-block">
+      <div class="chart-heading">Évolution mensuelle — commissions &amp; charges</div>
+      <div class="chart-legend">
+        <div class="legend-item"><span class="legend-swatch" style="background:var(--gold)"></span>Commissions</div>
+        <div class="legend-item"><span class="legend-swatch" style="background:var(--green)"></span>Charges</div>
+      </div>
+      <svg viewBox="0 0 660 195" xmlns="http://www.w3.org/2000/svg" class="chart-svg">
+        <line x1="10" y1="160" x2="650" y2="160" stroke="rgba(233,230,221,0.15)" stroke-width="1"/>
+        <rect x="15" y="58.0" width="20" height="102.0" rx="2" fill="var(--gold)"/>
+        <rect x="39" y="60.3" width="20" height="99.7" rx="2" fill="var(--green)"/>
+        <text x="37" y="176" class="chart-label" text-anchor="middle" font-size="10">JAN</text>
+        <rect x="87" y="54.5" width="20" height="105.5" rx="2" fill="var(--gold)"/>
+        <rect x="111" y="58.9" width="20" height="101.1" rx="2" fill="var(--green)"/>
+        <text x="109" y="176" class="chart-label" text-anchor="middle" font-size="10">FÉV</text>
+        <rect x="159" y="31.3" width="20" height="128.7" rx="2" fill="var(--gold)"/>
+        <rect x="183" y="60.3" width="20" height="99.7" rx="2" fill="var(--green)"/>
+        <text x="181" y="176" class="chart-label" text-anchor="middle" font-size="10">MAR</text>
+        <rect x="231" y="48.9" width="20" height="111.1" rx="2" fill="var(--gold)"/>
+        <rect x="255" y="55.8" width="20" height="104.2" rx="2" fill="var(--green)"/>
+        <text x="253" y="176" class="chart-label" text-anchor="middle" font-size="10">AVR</text>
+        <rect x="303" y="31.8" width="20" height="128.2" rx="2" fill="var(--gold)"/>
+        <rect x="327" y="58.7" width="20" height="101.3" rx="2" fill="var(--green)"/>
+        <text x="325" y="176" class="chart-label" text-anchor="middle" font-size="10">MAI</text>
+        <rect x="375" y="48.3" width="20" height="111.7" rx="2" fill="var(--gold)"/>
+        <rect x="399" y="34.4" width="20" height="125.6" rx="2" fill="var(--green)"/>
+        <text x="397" y="176" class="chart-label" text-anchor="middle" font-size="10">JUIN</text>
+        <rect x="447" y="20.0" width="20" height="140.0" rx="2" fill="var(--gold)"/>
+        <rect x="471" y="55.9" width="20" height="104.1" rx="2" fill="var(--green)"/>
+        <text x="469" y="176" class="chart-label" text-anchor="middle" font-size="10">JUIL</text>
+        <rect x="519" y="38.4" width="20" height="121.6" rx="2" fill="var(--gold)"/>
+        <rect x="543" y="55.9" width="20" height="104.1" rx="2" fill="var(--green)"/>
+        <text x="541" y="176" class="chart-label" text-anchor="middle" font-size="10">AOÛT</text>
+        <rect x="615" y="142.7" width="20" height="17.3" rx="2" fill="var(--green)"/>
+        <text x="613" y="176" class="chart-label" text-anchor="middle" font-size="10">SEPT</text>
+      </svg>
+    </div>
+
+    <div class="chart-block">
+      <div class="chart-heading">Résultat mensuel (commissions − charges)</div>
+      <div class="chart-legend">
+        <div class="legend-item"><span class="legend-swatch" style="background:var(--green)"></span>Mois excédentaire</div>
+        <div class="legend-item"><span class="legend-swatch" style="background:#B5573F"></span>Mois déficitaire</div>
+      </div>
+      <svg viewBox="0 0 660 195" xmlns="http://www.w3.org/2000/svg" class="chart-svg">
+        <line x1="10" y1="95" x2="650" y2="95" stroke="rgba(233,230,221,0.2)" stroke-width="1"/>
+        <rect x="27" y="89.3" width="20" height="5.7" rx="2" fill="var(--green)"/>
+        <text x="37" y="176" class="chart-label" text-anchor="middle" font-size="10">JAN</text>
+        <rect x="99" y="84.0" width="20" height="11.0" rx="2" fill="var(--green)"/>
+        <text x="109" y="176" class="chart-label" text-anchor="middle" font-size="10">FÉV</text>
+        <rect x="171" y="22.5" width="20" height="72.5" rx="2" fill="var(--green)"/>
+        <text x="181" y="176" class="chart-label" text-anchor="middle" font-size="10">MAR</text>
+        <rect x="243" y="77.6" width="20" height="17.4" rx="2" fill="var(--green)"/>
+        <text x="253" y="176" class="chart-label" text-anchor="middle" font-size="10">AVR</text>
+        <rect x="315" y="27.5" width="20" height="67.5" rx="2" fill="var(--green)"/>
+        <text x="325" y="176" class="chart-label" text-anchor="middle" font-size="10">MAI</text>
+        <rect x="387" y="95.0" width="20" height="34.7" rx="2" fill="#B5573F"/>
+        <text x="397" y="176" class="chart-label" text-anchor="middle" font-size="10">JUIN</text>
+        <rect x="459" y="5.0" width="20" height="90.0" rx="2" fill="var(--green)"/>
+        <text x="469" y="176" class="chart-label" text-anchor="middle" font-size="10">JUIL</text>
+        <rect x="531" y="51.1" width="20" height="43.9" rx="2" fill="var(--green)"/>
+        <text x="541" y="176" class="chart-label" text-anchor="middle" font-size="10">AOÛT</text>
+        <rect x="603" y="95.0" width="20" height="43.4" rx="2" fill="#B5573F"/>
+        <text x="613" y="176" class="chart-label" text-anchor="middle" font-size="10">SEPT</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="chart-block">
+    <div class="chart-heading">Répartition des commissions par canal (cumul, canaux actifs)</div>
+    <svg viewBox="0 0 420 328" xmlns="http://www.w3.org/2000/svg" class="chart-svg">
+      <text x="0" y="14" class="chart-label" font-size="11">CASH EXPRESS</text>
+      <rect x="0" y="20" width="300" height="12" rx="3" fill="rgba(233,230,221,0.08)"/>
+      <rect x="0" y="20" width="300.0" height="12" rx="3" fill="var(--gold)"/>
+      <text x="308.0" y="30" class="chart-value" font-size="10">4 743 574 CDF (29,7%)</text>
+      <text x="0" y="52" class="chart-label" font-size="11">CHANGE</text>
+      <rect x="0" y="58" width="300" height="12" rx="3" fill="rgba(233,230,221,0.08)"/>
+      <rect x="0" y="58" width="234.8" height="12" rx="3" fill="var(--green)"/>
+      <text x="242.8" y="68" class="chart-value" font-size="10">3 711 900 CDF (23,2%)</text>
+      <text x="0" y="90" class="chart-label" font-size="11">FIRSTMonie Lukunga</text>
+      <rect x="0" y="96" width="300" height="12" rx="3" fill="rgba(233,230,221,0.08)"/>
+      <rect x="0" y="96" width="191.4" height="12" rx="3" fill="var(--gold)"/>
+      <text x="199.4" y="106" class="chart-value" font-size="10">3 026 783 CDF (18,9%)</text>
+      <text x="0" y="128" class="chart-label" font-size="11">FIRSTMonie Tshangu</text>
+      <rect x="0" y="134" width="300" height="12" rx="3" fill="rgba(233,230,221,0.08)"/>
+      <rect x="0" y="134" width="115.8" height="12" rx="3" fill="var(--green)"/>
+      <text x="123.8" y="144" class="chart-value" font-size="10">1 831 742 CDF (11,5%)</text>
+      <text x="0" y="166" class="chart-label" font-size="11">M-PESA Agent</text>
+      <rect x="0" y="172" width="300" height="12" rx="3" fill="rgba(233,230,221,0.08)"/>
+      <rect x="0" y="172" width="107.9" height="12" rx="3" fill="var(--gold)"/>
+      <text x="115.9" y="182" class="chart-value" font-size="10">1 706 490 CDF (10,7%)</text>
+      <text x="0" y="204" class="chart-label" font-size="11">ORANGE MONEY</text>
+      <rect x="0" y="210" width="300" height="12" rx="3" fill="rgba(233,230,221,0.08)"/>
+      <rect x="0" y="210" width="37.5" height="12" rx="3" fill="var(--green)"/>
+      <text x="45.5" y="220" class="chart-value" font-size="10">593 325 CDF (3,7%)</text>
+      <text x="0" y="242" class="chart-label" font-size="11">AIRTEL MONEY</text>
+      <rect x="0" y="248" width="300" height="12" rx="3" fill="rgba(233,230,221,0.08)"/>
+      <rect x="0" y="248" width="13.0" height="12" rx="3" fill="var(--gold)"/>
+      <text x="21.0" y="258" class="chart-value" font-size="10">206 016 CDF (1,3%)</text>
+      <text x="0" y="280" class="chart-label" font-size="11">PAYWAY</text>
+      <rect x="0" y="286" width="300" height="12" rx="3" fill="rgba(233,230,221,0.08)"/>
+      <rect x="0" y="286" width="10.9" height="12" rx="3" fill="var(--green)"/>
+      <text x="18.9" y="296" class="chart-value" font-size="10">171 901 CDF (1,1%)</text>
+    </svg>
+  </div>
+
+  <div class="note">
+    <strong>Notes méthodologiques —</strong> Octobre, novembre et décembre 2025 n'ont pas été fournis (analyse partielle, 9 mois sur 12). Le rapport de septembre est un état de clôture d'inventaire : seules des charges y sont enregistrées (aucune commission), d'où un résultat de -441 750 CDF à vérifier auprès de la source. La répartition par canal reflète les seuls mois aux données concordantes entre rapports ; son cumul (≈15,99M CDF) ne recoupe donc pas exactement le total consolidé des commissions (24,19M CDF) — un écart hérité des rapports sources et déjà signalé dans le fichier d'origine.
+  </div>
+</section>
+
+<section id="terrain">
+  <div class="section-label">Sur le terrain</div>
+  <h2 class="section-title">Le développement commercial, au quotidien</h2>
+
+  <div class="gallery">
+    <div class="gallery-item video-item">
+      <video controls preload="none" poster="assets/poster-02.webp">
+        <source src="assets/video-02.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la lecture vidéo.
+      </video>
+      <div class="gallery-caption">
+        <div class="tag">Point de vente Pinbak</div>
+        <p>Visite d'un point de vente partenaire (Equity BCDC Express, FBN Money, Pinbak).</p>
+      </div>
+    </div>
+      <img src="assets/img-13.webp" alt="Réunion / échange professionnel" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Sur le terrain</div>
+        <p>Échange professionnel dans le cadre du développement commercial.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-14.webp" alt="Sur le terrain pour le projet CILU" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Projet CILU</div>
+        <p>En tenue de terrain pour le déploiement commercial CILU.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-15.webp" alt="Agent FirstBank / Firstmonie" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Partenariat bancaire</div>
+        <p>En poste comme agent FirstBank / Firstmonie.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-16.webp" alt="Agent Equity BCDC Express" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Partenariat bancaire</div>
+        <p>Représentation Equity BCDC Express sur le terrain.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-17.webp" alt="PEPELE Mobile" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Télécommunications</div>
+        <p>Développement commercial pour PEPELE Mobile.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-18.webp" alt="Cartons d'exportation British American Tobacco" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Projet B.A.T</div>
+        <p>Suivi logistique des cartons pour le projet British American Tobacco.</p>
+      </div>
+
+    <div class="gallery-item">
+      <img src="assets/img-19.webp" alt="Équipe CILU sur le terrain" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Projet CILU</div>
+        <p>Avec l'équipe déployée pour CILU (visages des collègues floutés).</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-20.webp" alt="Équipe FirstBank sur le terrain" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Partenariat bancaire</div>
+        <p>Session terrain avec l'équipe FirstBank / Firstmonie (visages des collègues floutés).</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-21.webp" alt="Réunion de coordination commerciale" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Coordination</div>
+        <p>Réunion de coordination avec des partenaires (visages des collègues floutés).</p>
+      </div>
+    </div>
+  
+    <div class="gallery-item">
+      <img src="assets/img-22.webp" alt="Au bureau avec un collègue" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Vie de bureau</div>
+        <p>Au poste avec un collègue (visages des autres personnes floutés).</p>
+      </div>
+    </div>
+  
+    <div class="gallery-item video-item">
+      <video controls preload="none" poster="assets/poster-03.webp">
+        <source src="assets/video-03.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la lecture vidéo.
+      </video>
+      <div class="gallery-caption">
+        <div class="tag">Formation / réunion</div>
+        <p>Extrait vidéo d'une session de formation ou de réunion professionnelle.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="assets/img-23.webp" alt="Équipe motorisée sur le terrain" loading="lazy" decoding="async">
+      <div class="gallery-caption">
+        <div class="tag">Logistique terrain</div>
+        <p>Équipe motorisée mobilisée pour la distribution et le déploiement commercial.</p>
+      </div>
+    </div>
+
+    <div class="gallery-item video-item">
+      <video controls preload="none" poster="assets/poster-04.webp">
+        <source src="assets/video-04.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la lecture vidéo.
+      </video>
+      <div class="gallery-caption">
+        <div class="tag">Sur le terrain</div>
+        <p>Séquence vidéo d'une activité de terrain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competences-langues">
+  <div class="section-label">Compétences complémentaires</div>
+  <h2 class="section-title">Langues &amp; outils</h2>
+
+  <div class="langtable">
+    <div class="lt-block">
+      <h3>Langues (parler / lire / écrire)</h3>
+      <svg viewBox="0 0 420 150" xmlns="http://www.w3.org/2000/svg" class="chart-svg">
+        <text x="0" y="14" class="chart-label">Français</text>
+        <rect x="0" y="20" width="300" height="12" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+        <rect x="0" y="20" width="300" height="12" rx="3" fill="var(--gold)"></rect>
+        <text x="308" y="30" class="chart-value">Très bon</text>
+
+        <text x="0" y="52" class="chart-label">Lingala</text>
+        <rect x="0" y="58" width="300" height="12" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+        <rect x="0" y="58" width="300" height="12" rx="3" fill="var(--gold)"></rect>
+        <text x="308" y="68" class="chart-value">Très bon</text>
+
+        <text x="0" y="90" class="chart-label">Swahili</text>
+        <rect x="0" y="96" width="300" height="12" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+        <rect x="0" y="96" width="200" height="12" rx="3" fill="var(--green)"></rect>
+        <text x="208" y="106" class="chart-value">Bon</text>
+
+        <text x="0" y="128" class="chart-label">Anglais</text>
+        <rect x="0" y="134" width="300" height="12" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+        <rect x="0" y="134" width="100" height="12" rx="3" fill="var(--green)"></rect>
+        <text x="108" y="144" class="chart-value">Élémentaire</text>
+      </svg>
+    </div>
+    <div class="lt-block">
+      <h3>Outils informatiques</h3>
+      <svg viewBox="0 0 420 150" xmlns="http://www.w3.org/2000/svg" class="chart-svg">
+        <text x="0" y="14" class="chart-label">Word</text>
+        <rect x="0" y="20" width="300" height="12" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+        <rect x="0" y="20" width="300" height="12" rx="3" fill="var(--gold)"></rect>
+        <text x="308" y="30" class="chart-value">Très bon</text>
+
+        <text x="0" y="52" class="chart-label">Excel</text>
+        <rect x="0" y="58" width="300" height="12" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+        <rect x="0" y="58" width="300" height="12" rx="3" fill="var(--gold)"></rect>
+        <text x="308" y="68" class="chart-value">Très bon</text>
+
+        <text x="0" y="90" class="chart-label">PowerPoint</text>
+        <rect x="0" y="96" width="300" height="12" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+        <rect x="0" y="96" width="200" height="12" rx="3" fill="var(--green)"></rect>
+        <text x="208" y="106" class="chart-value">Bon</text>
+
+        <text x="0" y="128" class="chart-label">Outlook</text>
+        <rect x="0" y="134" width="300" height="12" rx="3" fill="rgba(23,20,16,0.08)"></rect>
+        <rect x="0" y="134" width="200" height="12" rx="3" fill="var(--green)"></rect>
+        <text x="208" y="144" class="chart-value">Bon</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="temoignages">
+  <div class="section-label">Témoignages</div>
+  <h2 class="section-title">Ce que disent mes collaborateurs</h2>
+
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="quote">Gérard structure son secteur avec beaucoup de rigueur. Le suivi terrain de son équipe et des points de vente est constant et fiable.</p>
+      <div class="testi-author">[Nom du responsable]</div>
+      <div class="testi-role">Responsable régional, Pinbak Services</div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="quote">Un commercial de terrain sérieux, orienté résultats, capable de monter une équipe et de la faire progresser rapidement.</p>
+      <div class="testi-author">[Nom]</div>
+      <div class="testi-role">Partenaire commercial, projet CILU</div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="quote">Sa maîtrise du reporting et des procédures KYC nous a beaucoup aidés à fiabiliser le suivi du réseau d'agents Mobile Money.</p>
+      <div class="testi-author">[Nom]</div>
+      <div class="testi-role">Coordinateur, réseau agents</div>
+    </div>
+  </div>
+  <p class="testi-disclaimer">Témoignages à remplacer par vos références réelles, avec l'accord des personnes citées.</p>
+</section>
+
+<section id="blog">
+  <div class="section-label">Ressources</div>
+  <h2 class="section-title">Retours d'expérience terrain</h2>
+
+  <div class="blog-grid">
+    <div class="blog-card">
+      <div class="tag">Guide pratique</div>
+      <h3>Structurer un réseau d'agents Mobile Money efficace</h3>
+      <a href="#contact">Lire →</a>
+    </div>
+    <div class="blog-card">
+      <div class="tag">Terrain</div>
+      <h3>Prospection B2B en RDC : 5 leviers concrets</h3>
+      <a href="#contact">Lire →</a>
+    </div>
+    <div class="blog-card">
+      <div class="tag">Reporting</div>
+      <h3>Piloter la performance commerciale avec Excel</h3>
+      <a href="#contact">Lire →</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <h2>Discutons de votre prochain défi commercial</h2>
+  <p>30 minutes d'échange pour évaluer vos besoins de développement commercial ou de structuration d'équipe, sans engagement.</p>
+  <a href="#contact" class="btn btn-primary">Me contacter</a>
+</section>
+
+<section id="contact">
+  <div class="section-label">Contact</div>
+  <h2 class="section-title">Discutons de votre prochain projet commercial</h2>
+  <p>Disponible pour un poste, une mission ou un échange sur le développement commercial. Réponse sous 24h.</p>
+  <div class="contact-links">
+    <button type="button" id="contactRevealBtn" class="btn btn-primary" onclick="toggleContactDetails()">Voir mes coordonnées</button>
+    <a href="https://www.linkedin.com/in/gerardy-folo-61a9221a8" target="_blank" class="btn btn-outline">LinkedIn — Gérardy Folo</a>
+  </div>
+
+  <div id="contactDetails" class="contact-details">
+    <a href="mailto:etspinbak2023@gmail.com" class="contact-detail-item">
+      <span class="cd-icon">✉️</span>
+      <span class="cd-text">
+        <span class="cd-label">E-mail</span>
+        <span class="cd-value">etspinbak2023@gmail.com</span>
+      </span>
+    </a>
+    <a href="https://wa.me/243819946910" target="_blank" class="contact-detail-item">
+      <span class="cd-icon">💬</span>
+      <span class="cd-text">
+        <span class="cd-label">WhatsApp</span>
+        <span class="cd-value">+243 819 94 69 10</span>
+      </span>
+    </a>
+  </div>
+
+  <form class="contact-form" id="contactForm" onsubmit="return submitContactForm(event)">
+    <div class="form-row">
+      <div class="form-field">
+        <label for="cf-name">Nom complet *</label>
+        <input type="text" id="cf-name" required>
+      </div>
+      <div class="form-field">
+        <label for="cf-company">Entreprise</label>
+        <input type="text" id="cf-company">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-field">
+        <label for="cf-phone">Téléphone *</label>
+        <input type="tel" id="cf-phone" required>
+      </div>
+      <div class="form-field">
+        <label for="cf-email">Email *</label>
+        <input type="email" id="cf-email" required>
+      </div>
+    </div>
+    <div class="form-field">
+      <label for="cf-message">Votre message</label>
+      <textarea id="cf-message" placeholder="Décrivez votre besoin (poste, mission, secteur, zone...)"></textarea>
+    </div>
+    <label class="urgent-check">
+      <input type="checkbox" id="cf-urgent">
+      ⚡ Besoin urgent — me rappeler en priorité
+    </label>
+    <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+    <p class="form-note">L'envoi ouvre votre application e-mail avec le message pré-rempli, à destination de etspinbak2023@gmail.com.</p>
+  </form>
+
+  <div class="contact-meta">Kinshasa, République Démocratique du Congo</div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-brand">Gérard Folo Bilambo</div>
+      <p>Territory Manager Representative — Développement commercial, management d'équipes et pilotage de projets stratégiques à Kinshasa, RDC.</p>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/gerardy-folo-61a9221a8" target="_blank" aria-label="LinkedIn">in</a>
+        <a href="https://wa.me/243819946910" target="_blank" aria-label="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#etudes-cas">Études de cas</a>
+      <a href="#rapport-pinbak">Rapport annuel</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="mailto:etspinbak2023@gmail.com">✉️ etspinbak2023@gmail.com</a>
+      <a href="https://wa.me/243819946910" target="_blank">💬 +243 819 94 69 10</a>
+      <p>Kinshasa, République Démocratique du Congo</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Gérard Folo Bilambo — Portfolio commercial</div>
+</footer>
+
+<div class="modal-overlay" id="leadModal" onclick="if(event.target===this) closeLeadModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeLeadModal()" aria-label="Fermer">×</button>
+    <div class="modal-icon">📄</div>
+    <h3>Envie de recevoir mon CV actualisé ?</h3>
+    <p>Laissez votre e-mail : je vous envoie mon CV et reste disponible pour en discuter.</p>
+    <div class="form-field">
+      <label for="modal-email">Votre e-mail</label>
+      <input type="email" id="modal-email" placeholder="vous@entreprise.com">
+    </div>
+    <button type="button" class="btn btn-primary" onclick="submitLeadModal()">Recevoir mon CV</button>
+  </div>
+</div>
+
+<div class="cookie-banner" id="cookieBanner">
+  <p>Ce site utilise des cookies pour mesurer l'audience et améliorer votre expérience. Vous pouvez accepter ou refuser.</p>
+  <div class="cookie-actions">
+    <button type="button" class="cookie-accept" onclick="dismissCookieBanner()">Accepter</button>
+    <button type="button" class="cookie-refuse" onclick="dismissCookieBanner()">Refuser</button>
+  </div>
+</div>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="Retour en haut">↑</button>
+
+<script>
+  function toggleContactDetails(){
+    var panel = document.getElementById('contactDetails');
+    var btn = document.getElementById('contactRevealBtn');
+    var isOpen = panel.classList.toggle('open');
+    btn.textContent = isOpen ? 'Masquer mes coordonnées' : 'Voir mes coordonnées';
+  }
+
+  /* Positionnement dynamique de la nav sous la topbar (évite tout chevauchement, y compris quand le texte passe sur 2 lignes en mobile) */
+  function positionNav(){
+    var topbar = document.getElementById('topbar');
+    var navEl = document.querySelector('nav');
+    var navLinksEl = document.getElementById('navLinks');
+    if(!navEl) return;
+    var topbarH = (topbar && !document.body.classList.contains('topbar-hidden')) ? topbar.offsetHeight : 0;
+    navEl.style.top = topbarH + 'px';
+    if(navLinksEl){
+      navLinksEl.style.top = (topbarH + navEl.offsetHeight) + 'px';
+    }
+  }
+  window.positionNav = positionNav;
+  window.addEventListener('resize', positionNav);
+  window.addEventListener('load', positionNav);
+  positionNav();
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){ navLinks.classList.remove('open'); });
+    });
+  }
+
+  /* Études de cas — filtres */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var caseCards = document.querySelectorAll('#etudes-cas .case-card[data-category]');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-filter');
+      caseCards.forEach(function(card){
+        if(cat === 'tous' || card.getAttribute('data-category') === cat){
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  /* Compteurs animés */
+  var statValues = document.querySelectorAll('.stat-value');
+  var statsAnimated = false;
+  function animateStats(){
+    if(statsAnimated) return;
+    statsAnimated = true;
+    statValues.forEach(function(el){
+      var text = el.textContent.trim();
+      var target = parseInt(text.replace(/[^0-9]/g,''), 10);
+      var suffix = text.replace(/[0-9]/g,'');
+      if(isNaN(target)) return;
+      var current = 0;
+      var steps = 30;
+      var increment = target / steps;
+      var interval = setInterval(function(){
+        current += increment;
+        if(current >= target){
+          el.textContent = target + suffix;
+          clearInterval(interval);
+        } else {
+          el.textContent = Math.floor(current) + suffix;
+        }
+      }, 35);
+    });
+  }
+  var statsBar = document.querySelector('.stats-bar');
+  if(statsBar && 'IntersectionObserver' in window){
+    var statsObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){ animateStats(); }
+      });
+    }, {threshold:0.4});
+    statsObserver.observe(statsBar);
+  } else {
+    animateStats();
+  }
+
+  /* Pop-up lead magnet — affiché une fois après quelques secondes */
+  function closeLeadModal(){
+    document.getElementById('leadModal').classList.remove('open');
+  }
+  function submitLeadModal(){
+    var email = document.getElementById('modal-email').value.trim();
+    if(!email){ alert('Merci de renseigner votre e-mail.'); return; }
+    var subject = encodeURIComponent('Demande de CV — via portfolio');
+    var body = encodeURIComponent('Bonjour Gérard,\n\nMerci de m\'envoyer votre CV actualisé.\n\nMon e-mail : ' + email);
+    window.location.href = 'mailto:etspinbak2023@gmail.com?subject=' + subject + '&body=' + body;
+    closeLeadModal();
+  }
+  setTimeout(function(){
+    var modal = document.getElementById('leadModal');
+    if(modal) modal.classList.add('open');
+  }, 20000);
+
+  /* Bandeau cookies — affiché à l'arrivée (pas de persistance en aperçu Claude) */
+  function dismissCookieBanner(){
+    document.getElementById('cookieBanner').classList.remove('open');
+  }
+  setTimeout(function(){
+    var banner = document.getElementById('cookieBanner');
+    if(banner) banner.classList.add('open');
+  }, 1500);
+
+  /* Bouton retour en haut */
+  var backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ backToTop.classList.add('show'); }
+    else { backToTop.classList.remove('show'); }
+  });
+
+  /* Formulaire de contact -> ouvre le client e-mail avec le message pré-rempli */
+  function submitContactForm(e){
+    e.preventDefault();
+    var name = document.getElementById('cf-name').value.trim();
+    var company = document.getElementById('cf-company').value.trim();
+    var phone = document.getElementById('cf-phone').value.trim();
+    var email = document.getElementById('cf-email').value.trim();
+    var message = document.getElementById('cf-message').value.trim();
+    var urgent = document.getElementById('cf-urgent').checked;
+    var subject = encodeURIComponent((urgent ? '[URGENT] ' : '') + 'Demande de contact — ' + name);
+    var bodyLines = [
+      'Nom : ' + name,
+      'Entreprise : ' + (company || '—'),
+      'Téléphone : ' + phone,
+      'Email : ' + email,
+      'Urgent : ' + (urgent ? 'Oui' : 'Non'),
+      '',
+      'Message :',
+      message || '—'
+    ];
+    var body = encodeURIComponent(bodyLines.join('\n'));
+    window.location.href = 'mailto:etspinbak2023@gmail.com?subject=' + subject + '&body=' + body;
+    return false;
+  }
+</script>
+
+</body>
+</html>
